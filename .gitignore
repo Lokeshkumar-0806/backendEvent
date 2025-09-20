@@ -20,9 +20,6 @@ build/
 # Vercel
 .vercel/
 
-# Lock files
-package-lock.json
-yarn.lock
-
-# Optional: database files
-db.js
+# Lock files (optional, only if you want to ignore)
+# package-lock.json
+# yarn.lock
